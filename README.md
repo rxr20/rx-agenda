@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="resources/img/topbanner.jpg" alt="rx-agenda banner" width="100%">
+</p>
+
 # rx-agenda
 📅 Flutter based agenda app for Android &amp; Windows
 
