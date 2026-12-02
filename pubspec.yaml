@@ -1,0 +1,29 @@
+name: rxagenda
+description: RxAgenda - a playful local-first habit and personal agenda notebook.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.5
+  flutter: '>=3.22.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.2
+  sqflite: ^2.3.3+1
+  sqflite_common_ffi: ^2.3.3
+  sqlite3_flutter_libs: ^0.5.24
+  path: ^1.9.0
+  characters: ^1.3.0
+  path_provider: ^2.1.4
+  file_picker: ^10.3.3
+  flutter_markdown: ^0.7.3+2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
