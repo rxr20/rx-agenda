@@ -1,7 +1,6 @@
 <p align="center">
   <img src="resources/img/topbanner.jpg" alt="rx-agenda banner" width="100%">
 </p>
-
 # rx-agenda
 📅 Flutter based agenda app for Android &amp; Windows
 
@@ -13,7 +12,7 @@
 
 ## About
 
-RX-Agenda is my personal app for daily calendar events, habits, notes and more. It has a gamification twist to make it a little more interactive. Besides achievements and stats, there's points that add up every day. These points can be used to get items that you can place on a persistent map, to decorate it.
+RX-Agenda is my personal app for daily calendar events, habits, notes and more. It has a gamification twist to make it a little more interactive. Besides achievements and stats, there's points that add up every day. These points can be used to get items that you can place on a persistent map, to decorate it. It's still in development and features might change with future updates. Suggestions are welcomed!
 
 
 
@@ -69,6 +68,11 @@ flutter build apk --release
 ```
 
 Copy `build/app/outputs/flutter-apk/app-release.apk` to your device and open it. You may need to allow installs from unknown sources.
+
+
+<p align="center">
+  <img src="resources/img/screensbanner.jpg" alt="rx-agenda banner" width="100%">
+</p>
 
 ## App Store
 
